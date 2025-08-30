@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الكون ستور - علي الغدير</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+            background-color: #0d0d0d;
+            color: #f5f5f5;
+        }
+
+        /* خلفية متحركة */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: radial-gradient(circle, rgba(255,215,0,0.05), transparent 70%);
+            animation: moveBg 60s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes moveBg {
+            0% { transform: translate(0,0); }
+            50% { transform: translate(100px,50px); }
+            100% { transform: translate(0,0); }
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(90deg, #1a1a1a, #333);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            color: #ffd700;
+        }
+
+        header p {
+            font-size: 1.3em;
+            margin-top: 10px;
+            color: #ccc;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        h2 {
+            font-size: 2.2em;
+            color: #ffd700;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .story {
+            background-color: #1a1a1a;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.2);
+            line-height: 1.8;
+            transition: 0.3s ease-in-out;
+        }
+
+        .story:hover {
+            box-shadow: 0 0 40px rgba(255, 215, 0, 0.4);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.5);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #111;
+            color: #888;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>الكون ستور</h1>
+        <p>تجربة فخمة لعالم الساعات مع علي الغدير</p>
+    </header>
+
+    <section>
+        <h2>قصتنا</h2>
+        <div class="story">
+            <p>
+                بدأ الكون ستور كحلم صغير، وواجهنا صعوبات وفشل في البداية. لكن الإصرار والتصميم حول الفشل إلى قصة نجاح ملهمة، 
+                لنقدم لكم الآن مجموعة رائعة من الساعات التي تجمع بين الفخامة والجودة. نحن هنا لنقدم لكم تجربة تسوق فريدة ومميزة.
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>معرض الساعات</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1612832020965-f4a3b0f6c3c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="ساعة 1">
+            <img src="https://images.unsplash.com/photo-1565372911079-5eb1f1543a25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="ساعة 2">
+            <img src="https://images.unsplash.com/photo-1598136495933-6373f5294e0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="ساعة 3">
+            <img src="https://images.unsplash.com/photo-1580910051073-3f7d7e0d7f16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="ساعة 4">
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 علي الغدير - الكون ستور. جميع الحقوق محفوظة.
+    </footer>
+
+</body>
+</html>
